@@ -1,0 +1,4 @@
+{
+  "workspace.ignoreDir": ["wasm/.build", "node_modules", "public"],
+  "diagnostics.globals": ["vim"]
+}
