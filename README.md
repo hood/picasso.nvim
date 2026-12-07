@@ -1,5 +1,8 @@
 # picasso.nvim
 
+<img width="1667" height="1087" alt="image" src="https://github.com/user-attachments/assets/5747bac1-a66b-46af-b233-9003d60b7ea4" />
+
+
 Build Neovim colorschemes with a live preview rendered by a **real Neovim**,
 compiled to WebAssembly and running in your browser tab. No emulation: the
 same `highlights.scm` queries, extmark priorities, attribute merging and
